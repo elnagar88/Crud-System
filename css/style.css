@@ -1,0 +1,87 @@
+body{
+    background-color: #24353f;
+}
+.card{
+    background-color: #24353f;
+    box-shadow: 2px 10px  15px 20px rgba(0, 0, 0, 0.17);
+}
+.card h1{
+    color: #17a2b8;
+}
+.form-control{
+    background-color: transparent;
+    color: white;
+}
+.form-control::placeholder{
+    color: rgba(255, 255, 255, 0.582);
+}
+.form-control:focus{
+    background-color: transparent;
+    color: white;
+}
+.card p.text-success{
+    color: #28a745 !important;
+}
+.card p.text-danger{
+    color: #dc3545 !important;
+}
+.password-box{
+    position: relative;
+}
+.password-box .form-control{
+    padding-right: 45px;
+    background-image: none;
+}
+.eye-icon{
+    position: absolute;
+    top: 21px;
+    right: 15px;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.582);
+    cursor: pointer;
+    z-index: 5;
+}
+.eye-icon:hover{
+    color: #17a2b8;
+}
+.strength-bar{
+    height: 6px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    overflow: hidden;
+}
+.strength-fill{
+    height: 100%;
+    width: 0%;
+    transition: all .4s;
+}
+.strength-text{
+    font-size: 14px;
+}
+.form-check-input{
+    background-color: transparent;
+    border-color: #17a2b8;
+}
+.form-check-input:checked{
+    background-color: #17a2b8;
+    border-color: #17a2b8;
+}
+.navbar-brand{
+    color: #17a2b8;
+}
+.btn{
+    border: 1px solid #17a2b8;
+    color: #17a2b8;
+}
+.card p,a{
+    color: white;
+    text-decoration: none;
+}
+.btn:hover{
+    background-color: #17a2b8;
+    color: white;
+}
+nav{
+    background-color: #24353f;
+    box-shadow: 10px 10px  10px 10px rgba(0, 0, 0, 0.16);
+}

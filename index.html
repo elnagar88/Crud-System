@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center align-content-center">
+            <div class="col-md-8">
+                <div class="card mt-5 p-5 text-center">
+                    <h1>Smart Login System</h1>
+                    <div class="my-2">
+                        <input oninput="validateName()" type="text" class="form-control  py-2" placeholder="Enter your name" id="nameInput">
+                        <div class="invalid-feedback text-start">Name must contain letters only</div>
+                    </div>
+                    <div class="my-2">
+                        <input oninput="validateEmail()" type="email" class="form-control  py-2" placeholder="Enter your email" id="emailInput">
+                        <div class="invalid-feedback text-start">Email is not valid (example: name@gmail.com)</div>
+                    </div>
+                    <div class="password-box my-3">
+                        <input oninput="validatePassword();checkStrength()" type="password" class="form-control  py-2" placeholder="Enter password" id="passwordInput">
+                        <i onclick="togglePassword(this)" class="fa-solid fa-eye eye-icon"></i>
+                        <div class="invalid-feedback text-start">Password must be at least 8 characters with letters and numbers</div>
+                        <div class="strength-bar mt-2">
+                            <div id="strengthFill" class="strength-fill"></div>
+                        </div>
+                        <span id="strengthText" class="strength-text d-block text-start mt-1"></span>
+                    </div>
+                    <p id="done" class="my-2"></p>
+                    <button class="btn my-2" onclick="btnSignup()">Sign Up</button>
+                    <p class="my-3">You have an account? <a href="html/login.html">Signin</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
